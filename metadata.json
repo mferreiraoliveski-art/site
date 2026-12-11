@@ -1,0 +1,6 @@
+{
+  "name": "Grêmio 1903",
+  "description": "Portal de notícias Grêmio 1903 com tema WordPress exportável e painel de administração personalizado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
